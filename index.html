@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>វិមានគរុកោសល្យពុទ្ធវិធី - គេហទំព័រអប់រំសម្រាប់គរុសិស្ស</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;700&family=Khmer+OS+Muol+Light&family=Siemreap&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Siemreap', sans-serif;
+            background-color: #fdf6e3;
+            color: #5c3d2e;
+        }
+        .khmer-muol { font-family: 'Khmer OS Muol Light', serif; }
+        .kantumruy { font-family: 'Kantumruy Pro', sans-serif; }
+        
+        .gold-gradient {
+            background: linear-gradient(135deg, #d4af37 0%, #f9d976 100%);
+        }
+        .border-khmer {
+            border: 8px solid;
+            border-image: url('https://www.transparenttextures.com/patterns/dark-wood.png') 30 round;
+        }
+        .card-shadow {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        .active-tab {
+            background-color: #d4af37;
+            color: white;
+            border-bottom: 4px solid #78350f;
+        }
+        .flower-bg {
+            background-image: url('https://www.transparenttextures.com/patterns/lotus.png');
+        }
+    </style>
+</head>
+<body class="flower-bg">
+
+    <!-- Header Section -->
+    <header class="gold-gradient text-[#78350f] py-8 shadow-lg border-b-4 border-[#78350f]">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="khmer-muol text-2xl md:text-4xl mb-2">វិមានគរុកោសល្យពុទ្ធវិធី</h1>
+            <p class="text-lg md:text-xl font-bold opacity-80 italic">«ការបណ្ដុះបញ្ញា និងសីលធម៌ តាមគន្លងសាស្ត្រាចារ្យឯកនៃលោក»</p>
+        </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="bg-white sticky top-0 z-50 shadow-md border-b">
+        <div class="container mx-auto px-2 flex overflow-x-auto whitespace-nowrap scrollbar-hide">
+            <button onclick="showSection('home')" id="tab-home" class="py-4 px-6 font-bold hover:bg-orange-50 active-tab transition-all">ទំព័រដើម</button>
+            <button onclick="showSection('lessons')" id="tab-lessons" class="py-4 px-6 font-bold hover:bg-orange-50 transition-all">មេរៀនពុទ្ធវិធី</button>
+            <button onclick="showSection('psychology')" id="tab-psychology" class="py-4 px-6 font-bold hover:bg-orange-50 transition-all">ចិត្តគរុកោសល្យ</button>
+            <button onclick="showSection('quiz')" id="tab-quiz" class="py-4 px-6 font-bold hover:bg-orange-50 transition-all">តេស្តសមត្ថភាព</button>
+            <button onclick="showSection('refs')" id="tab-refs" class="py-4 px-6 font-bold hover:bg-orange-50 transition-all">ឯកសារយោង</button>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-8 max-w-5xl">
+        
+        <!-- Section: Home -->
+        <section id="sec-home" class="section-content">
+            <div class="bg-white p-8 rounded-2xl border-l-8 border-orange-500 card-shadow mb-8">
+                <div class="flex flex-col md:flex-row items-center gap-8">
+                    <div class="md:w-1/3 text-center">
+                        <div class="bg-orange-100 p-10 rounded-full inline-block border-4 border-orange-200">
+                             
+                        </div>
+                    </div>
+                    <div class="md:w-2/3">
+                        <h2 class="khmer-muol text-xl text-orange-700 mb-4">សេចក្តីស្វាគមន៍</h2>
+                        <p class="text-lg leading-relaxed mb-4">
+                            សូមស្វាគមន៍មកកាន់បណ្ណាល័យឌីជីថលសម្រាប់គរុសិស្ស និងសាស្ត្រាចារ្យ។ ទីនេះគឺជាកន្លែងចងក្រងនូវវិចារណញ្ញាណអប់រំដែលបានដកស្រង់ចេញពីដំណើរប្រោសសត្វរបស់ព្រះសម្មាសម្ពុទ្ធ ដើម្បីយកមកអនុវត្តក្នុងថ្នាក់រៀនសម័យទំនើប។
+                        </p>
+                        <div class="bg-orange-50 p-4 rounded-lg italic text-orange-800 border-l-4 border-orange-300">
+                            "គ្រូបង្រៀនមិនត្រឹមតែផ្ដល់ចំណេះដឹងទេ ប៉ុន្តែត្រូវបំភ្លឺផ្លូវជីវិតឱ្យសិស្សានុសិស្ស។"
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow border-t-4 border-orange-400">
+                    <h3 class="font-bold text-lg mb-2">ស្គាល់សិស្ស</h3>
+                    <p class="text-sm">យល់ពីសក្តានុពល និងចរិតលក្ខណៈបុគ្គលរបស់សិស្សម្នាក់ៗ។</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow border-t-4 border-orange-400">
+                    <h3 class="font-bold text-lg mb-2">បង្រៀនតាមលំដាប់</h3>
+                    <p class="text-sm">ការកសាងចំណេះដឹងពីងាយទៅពិបាក ធានាឱ្យសិស្សងាយយល់។</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow border-t-4 border-orange-400">
+                    <h3 class="font-bold text-lg mb-2">មេត្តាធម៌</h3>
+                    <p class="text-sm">ការបង្កើតបរិយាកាសថ្នាក់រៀនប្រកបដោយក្តីស្រឡាញ់ និងការយល់ចិត្ត Tune-in ទៅកាន់បេះដូងសិស្ស។</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Lessons -->
+        <section id="sec-lessons" class="section-content hidden">
+            <h2 class="khmer-muol text-2xl text-center text-orange-800 mb-10">មធ្យោបាយ និងយុទ្ធវិធីបង្រៀន</h2>
+            
+            <div class="space-y-12">
+                <!-- Lesson 1 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden border">
+                    <div class="gold-gradient p-6 border-b-2 border-orange-600">
+                        <div class="flex justify-between items-center">
+                            <h3 class="khmer-muol text-xl text-orange-900">មេរៀនទី១៖ ការបង្រៀនតាមបុគ្គល (Individualized Instruction)</h3>
+                            <span class="bg-white text-orange-800 px-4 py-1 rounded-full font-bold text-sm">ពុទ្ធវិធី</span>
+                        </div>
+                    </div>
+                    
+                    <div class="p-8 space-y-8">
+                        <div>
+                            <h4 class="font-bold text-orange-800 text-lg border-b-2 border-orange-100 pb-2 mb-4">១. ទ្រឹស្ដីគ្រឹះ៖ ឥន្ទ្រីយបរោបរិយត្តញ្ញាណ</h4>
+                            <p class="leading-relaxed">
+                                ព្រះពុទ្ធមិនដែលប្រើ "មេរៀនតែមួយសម្រាប់មនុស្សគ្រប់គ្នា" ឡើយ។ មុននឹងបង្រៀន ទ្រង់តែងពិនិត្យមើល **ឥន្ទ្រីយ** (សមត្ថភាពផ្លូវចិត្ត) និង **ចរិត** (និន្នាការ) របស់សិស្ស។ នេះស្របនឹងទ្រឹស្ដី **Differentiated Instruction** ក្នុងគរុកោសល្យសម័យថ្មី។
+                            </p>
+                        </div>
+
+                        <div class="bg-orange-50 p-6 rounded-xl border-l-4 border-orange-500">
+                            <h4 class="font-bold text-orange-800 mb-4">២. ករណីសិក្សាពីពុទ្ធប្រវត្តិ (Case Studies)</h4>
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div class="bg-white p-4 rounded-lg shadow-sm border">
+                                    <h5 class="font-bold text-orange-700 mb-2">ករណីទី១៖ ព្រះចុល្លបន្ថក</h5>
+                                    <p class="text-sm leading-relaxed italic">
+                                        ព្រះពុទ្ធបានឱ្យគាត់ **"អង្អែលកំណាត់សំពត់ស"** រួចឱ្យសូត្រថា "រជោហរណំ" (គ្រឿងជូតធូលី) ដើម្បីឱ្យត្រូវនឹងចរិតរបស់គាត់ដែលចូលចិត្តភាពស្អាតស្អំ។
+                                    </p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg shadow-sm border">
+                                    <h5 class="font-bold text-orange-700 mb-2">ករណីទី២៖ អង្គុលីមាល</h5>
+                                    <p class="text-sm leading-relaxed italic">
+                                        ព្រះពុទ្ធប្រើវិធី **"ឈប់"**។ "តថាគតឈប់ហើយ អ្នកឯណោះទេដែលមិនទាន់ឈប់"។ ពាក្យមួយម៉ាត់នេះ វាយចំ "ចំណុចគិត" ធ្វើឱ្យគាត់ភ្ញាក់រលឹកភ្លាម។
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold text-orange-800 text-lg border-b-2 border-orange-100 pb-2 mb-4">៣. របៀបអនុវត្តក្នុងថ្នាក់រៀនជាក់ស្ដែង</h4>
+                            <div class="grid md:grid-cols-3 gap-6">
+                                <div class="text-center p-4">
+                                    <div class="bg-orange-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-3 font-bold text-orange-700">A</div>
+                                    <h5 class="font-bold mb-2 text-sm">ការវាយតម្លៃសិស្ស (Profiling)</h5>
+                                </div>
+                                <div class="text-center p-4">
+                                    <div class="bg-orange-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-3 font-bold text-orange-700">B</div>
+                                    <h5 class="font-bold mb-2 text-sm">កិច្ចការចម្រុះ (Choice Boards)</h5>
+                                </div>
+                                <div class="text-center p-4">
+                                    <div class="bg-orange-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-3 font-bold text-orange-700">C</div>
+                                    <h5 class="font-bold mb-2 text-sm">ការបង្រៀនផ្ទាល់ម្នាក់ៗ</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lesson 2 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden border">
+                    <div class="gold-gradient p-6 border-b-2 border-amber-600">
+                        <div class="flex justify-between items-center">
+                            <h3 class="khmer-muol text-xl text-amber-900">មេរៀនទី២៖ ការប្រើរូបារម្មណ៍ប្រៀបធៀប (Analogies in Teaching)</h3>
+                            <span class="bg-white text-amber-800 px-4 py-1 rounded-full font-bold text-sm">ពុទ្ធវិធី</span>
+                        </div>
+                    </div>
+                    
+                    <div class="p-8 space-y-8">
+                        <div>
+                            <h4 class="font-bold text-amber-800 text-lg border-b-2 border-amber-100 pb-2 mb-4">១. សារៈសំខាន់នៃរូបារម្មណ៍ (The Power of Metaphor)</h4>
+                            <p class="leading-relaxed">
+                                ការបង្រៀននូវទ្រឹស្ដីដែលអរូបិយ (Abstract) ឱ្យទៅជាជាក់ស្តែង (Concrete) គឺជាសិល្បៈរបស់គ្រូបង្រៀន។
+                            </p>
+                        </div>
+
+                        <div class="bg-amber-50 p-6 rounded-xl border-l-4 border-amber-500">
+                            <h4 class="font-bold text-amber-800 mb-4">២. ករណីសិក្សាពីពុទ្ធប្រវត្តិ (Case Studies)</h4>
+                            <div class="space-y-6">
+                                <div class="bg-white p-5 rounded-lg shadow-sm border">
+                                    <h5 class="font-bold text-amber-700 mb-2">ក. ខ្សែពិណ ៣ (រឿងព្រះសោណៈ) - ការស្វែងរកតុល្យភាព</h5>
+                                    <p class="text-xs italic text-gray-700">មេរៀន៖ ការរៀនសូត្រត្រូវមានតុល្យភាព (មិនតឹងតែងពេក មិនធូររលុងពេក)។</p>
+                                </div>
+                                <div class="bg-white p-5 rounded-lg shadow-sm border">
+                                    <h5 class="font-bold text-amber-700 mb-2">ខ. ស្លឹកព្រៃសិម្សបា - ការកំណត់អាទិភាពនៃមេរៀន</h5>
+                                    <p class="text-xs italic text-gray-700">មេរៀន៖ គ្រូត្រូវចេះសម្រិតសម្រាំងខ្លឹមសារមេរៀន (Core Curriculum) ដែលចាំបាច់បំផុត។</p>
+                                </div>
+                                <div class="bg-white p-5 rounded-lg shadow-sm border">
+                                    <h5 class="font-bold text-amber-700 mb-2">គ. ក្បូនចម្លង - ធម៌ជាមធ្យោបាយ មិនមែនជាគោលដៅបញ្ចប់</h5>
+                                    <p class="text-xs italic text-gray-700">មេរៀន៖ ឧបករណ៍អប់រំ គឺជាមធ្យោបាយជួយឱ្យសិស្សដល់គោលដៅ (បញ្ញា)។</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lesson 3 (NEW DETAILED UPDATE) -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden border">
+                    <div class="gold-gradient p-6 border-b-2 border-pink-600">
+                        <div class="flex justify-between items-center">
+                            <h3 class="khmer-muol text-xl text-pink-900">មេរៀនទី៣៖ ការរៀនតាមរយៈការអនុវត្ត (Active & Problem-Based Learning)</h3>
+                            <span class="bg-white text-pink-800 px-4 py-1 rounded-full font-bold text-sm">ពុទ្ធវិធី</span>
+                        </div>
+                    </div>
+                    
+                    <div class="p-8 space-y-8">
+                        <div>
+                            <h4 class="font-bold text-pink-800 text-lg border-b-2 border-pink-100 pb-2 mb-4">១. ទ្រឹស្ដីគ្រឹះ៖ ការកសាងបញ្ញាតាមសកម្មភាព (Inquiry-Based Learning)</h4>
+                            <p class="leading-relaxed">
+                                ព្រះពុទ្ធមិនដែលបង្ខំឱ្យសិស្សជឿភ្លាមៗនោះទេ ប៉ុន្តែទ្រង់ជំរុញឱ្យសិស្ស «ពិសោធន៍» និង «ដោះស្រាយបញ្ហា» ដើម្បីឱ្យបញ្ញាកើតចេញពីខាងក្នុង។ ក្នុងគរុកោសល្យសម័យថ្មី នេះស្របនឹងទ្រឹស្ដី **Constructivism** (ការកសាងចំណេះដឹងដោយខ្លួនឯង) និង **Active Learning**។
+                            </p>
+                        </div>
+
+                        <div class="bg-pink-50 p-6 rounded-xl border-l-4 border-pink-500">
+                            <h4 class="font-bold text-pink-800 mb-4">២. ករណីសិក្សាពីពុទ្ធប្រវត្តិ (Case Studies)</h4>
+                            <div class="space-y-6">
+                                <div class="bg-white p-5 rounded-lg shadow-sm border">
+                                    <h5 class="font-bold text-pink-700 mb-2">ក. នាងកីសាគោតមី និងគ្រាប់ស្ពៃ - យុទ្ធវិធីដាក់កិច្ចការស្វែងរកការពិត</h5>
+                                    <p class="text-sm leading-relaxed mb-3">
+                                        នាងកីសាគោតមី យំសោកស្លាប់ស្មារតីព្រោះកូនស្លាប់ ហើយមកសុំឱ្យព្រះពុទ្ធជួយកូនឱ្យរស់វិញ។ ព្រះអង្គមិនបានប្រើពាក្យបង្រៀនឱ្យលះបង់ភ្លាមទេ (ព្រោះចិត្តនាងកំពុងក្តៅ) ប៉ុន្តែទ្រង់ប្រើវិធី **"Experiential Learning"**៖
+                                    </p>
+                                    <p class="text-xs italic text-gray-700 mb-2 bg-pink-100 p-2 rounded">
+                                        "ចូរនាងទៅរកគ្រាប់ស្ពៃពីផ្ទះណាដែលមិនដែលមានសមាជិកគ្រួសារស្លាប់មកឱ្យតថាគតចុះ។"
+                                    </p>
+                                    <p class="text-xs leading-relaxed">
+                                        តាមរយៈការដើរសួរគ្រប់ផ្ទះ ហើយរកមិនបាន នាងក៏ "យល់ដឹង" ដោយខ្លួនឯងថា សេចក្តីស្លាប់គឺជាច្បាប់ធម្មជាតិ។ នេះគឺជាការរៀនតាមរយៈសកម្មភាព (Learning by Doing)។
+                                    </p>
+                                    <p class="text-xs mt-2 font-bold text-pink-900 underline">មេរៀន៖ គ្រូត្រូវរៀបចំសកម្មភាពដែលអនុញ្ញាតឱ្យសិស្ស "រកឃើញ" ចំណេះដឹងដោយខ្លួនឯង។</p>
+                                </div>
+
+                                <div class="bg-white p-5 rounded-lg shadow-sm border">
+                                    <h5 class="font-bold text-pink-700 mb-2">ខ. រឿងព្រួញពុល - ការកំណត់បញ្ហាអាទិភាព (Pragmatism)</h5>
+                                    <p class="text-sm leading-relaxed mb-3">
+                                        ភិក្ខុមួយអង្គ (មាលុង្ក្យបុត្ត) បានសួរព្រះពុទ្ធនូវសំណួរទស្សនវិជ្ជាវែងឆ្ងាយ (តើលោកនេះកើតឡើងដោយរបៀបណា?...)។ ព្រះអង្គបានតបដោយការប្រៀបធៀបនឹង **"បុរសដែលត្រូវព្រួញពុល"**៖
+                                    </p>
+                                    <p class="text-xs italic text-gray-700 mb-2">
+                                        "បើបុរសនោះមិនព្រមឱ្យពេទ្យដកព្រួញចេញទេ ដោយរវល់តែសួរថា តើអ្នកណាជាអ្នកបាញ់? ព្រួញធ្វើពីឈើអ្វី?... នោះបុរសនោះនឹងស្លាប់មុនពេលបានចម្លើយ។"
+                                    </p>
+                                    <p class="text-xs mt-2 font-bold text-pink-900 underline">មេរៀន៖ ការអប់រំត្រូវផ្ដោតលើការដោះស្រាយបញ្ហាចំពោះមុខ និងមានប្រយោជន៍ជាក់ស្តែង (Relevant to Real Life)។</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold text-pink-800 text-lg border-b-2 border-pink-100 pb-2 mb-4">៣. របៀបអនុវត្តក្នុងថ្នាក់រៀនជាក់ស្ដែង</h4>
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div class="bg-white p-4 rounded-lg shadow border-l-4 border-pink-400">
+                                    <h5 class="font-bold text-sm mb-2 uppercase">ការរៀនតាមរយៈគម្រោង (Project-Based)</h5>
+                                    <p class="text-xs">ជំនួសឱ្យការឱ្យសិស្សមើលស្លាយមេរៀន គ្រូគួរឱ្យសិស្សធ្វើគម្រោងដោះស្រាយបញ្ហាក្នុងសហគមន៍ (ឧទាហរណ៍៖ ការគ្រប់គ្រងសំរាមក្នុងសាលា) ដើម្បីរៀនពីវិទ្យាសាស្ត្រ និងសីលធម៌។</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg shadow border-l-4 border-pink-400">
+                                    <h5 class="font-bold text-sm mb-2 uppercase">យុទ្ធវិធីសាកសួរ (Inquiry Method)</h5>
+                                    <p class="text-xs">ប្រើសំណួរ "ហេតុអ្វី?" និង "យ៉ាងដូចម្ដេច?" ឱ្យបានច្រើន ដើម្បីឱ្យសិស្សត្រិះរិះដោះស្រាយបញ្ហាក្នុងមេរៀន ជាជាងការចាំចម្លើយពីគ្រូ។</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Psychology -->
+        <section id="sec-psychology" class="section-content hidden">
+            <h2 class="khmer-muol text-2xl text-center text-brown-800 mb-6">ចិត្តគរុកោសល្យ និងសីលធម៌គ្រូ</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl border-2 border-dashed border-orange-300">
+                    <h3 class="khmer-muol text-lg text-orange-700 mb-4 text-center">ព្រហ្មវិហារធម៌ ៤ ក្នុងថ្នាក់រៀន</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-orange-500 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold flex-shrink-0">ម</div>
+                            <div>
+                                <h4 class="font-bold">មេត្តា</h4>
+                                <p class="text-sm">ស្រឡាញ់សិស្ស និងចង់ឱ្យសិស្សមានក្តីសុខក្នុងការរៀនសូត្រ។</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="bg-orange-500 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold flex-shrink-0">ក</div>
+                            <div>
+                                <h4 class="font-bold">ករុណា</h4>
+                                <p class="text-sm">អាណិតអាសូរ និងជួយសិស្សដែលរៀនខ្សោយ ឬជួបការលំបាក។</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="bg-orange-500 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold flex-shrink-0">មុ</div>
+                            <div>
+                                <h4 class="font-bold">មុទិតា</h4>
+                                <p class="text-sm">រីករាយនៅពេលឃើញសិស្សជោគជ័យ និងទទួលបានលទ្ធផលល្អ។</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="bg-orange-500 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold flex-shrink-0">ឧប</div>
+                            <div>
+                                <h4 class="font-bold">ឧបេក្ខា</h4>
+                                <p class="text-sm">យុត្តិធម៌ មិនលម្អៀង និងមានចិត្តកណ្តាលចំពោះសិស្សគ្រប់រូប។</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl border-2 border-dashed border-orange-300">
+                    <h3 class="khmer-muol text-lg text-orange-700 mb-4 text-center">សិល្បៈនៃការប្រើវាចា</h3>
+                    <ul class="list-disc list-inside mt-4 space-y-2 text-sm">
+                        <li><strong>វាចាពិត៖</strong> បង្រៀននូវអ្វីដែលជាសច្ចភាព និងត្រឹមត្រូវ។</li>
+                        <li><strong>វាចាផ្អែមល្ហែម៖</strong> ប្រើពាក្យលើកទឹកចិត្ត មិនជេរប្រមាថសិស្ស។</li>
+                        <li><strong>វាចាមានប្រយោជន៍៖</strong> បង្រៀនតែអ្វីដែលសិស្សអាចយកទៅប្រើការបាន។</li>
+                        <li><strong>ត្រូវតាមកាលៈទេសៈ៖</strong> បង្រៀននៅពេលដែលសិស្សមានស្មារតីចង់ស្តាប់។</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Quiz -->
+        <section id="sec-quiz" class="section-content hidden">
+            <div class="bg-white p-8 rounded-2xl shadow-xl border-t-8 border-orange-600">
+                <h2 class="khmer-muol text-2xl text-center mb-6">តេស្តសមត្ថភាពអន្តរកម្ម</h2>
+                <div id="quiz-container">
+                    <div id="question-box" class="mb-6">
+                        <p id="question-text" class="text-lg font-bold mb-4"></p>
+                        <div id="options-container" class="space-y-3">
+                            <!-- Options will be loaded here -->
+                        </div>
+                    </div>
+                    <div id="quiz-feedback" class="hidden p-4 rounded-lg mb-4"></div>
+                    <button id="next-btn" onclick="nextQuestion()" class="hidden bg-orange-600 text-white px-8 py-2 rounded-full hover:bg-orange-700 transition-all">សំណួរបន្ទាប់</button>
+                    
+                    <div id="result-box" class="hidden text-center">
+                        <h3 class="text-3xl font-bold mb-4">លទ្ធផលរបស់អ្នក</h3>
+                        <p id="score-text" class="text-5xl text-orange-600 mb-6 font-bold"></p>
+                        <button onclick="restartQuiz()" class="bg-gray-800 text-white px-8 py-2 rounded-full hover:bg-black">សាកល្បងម្ដងទៀត</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: References -->
+        <section id="sec-refs" class="section-content hidden">
+            <div class="bg-white p-8 rounded-2xl shadow border">
+                <h2 class="khmer-muol text-xl mb-6 border-b pb-2">ឯកសារយោង (APA 7th Edition)</h2>
+                <ul class="space-y-4 text-sm md:text-base">
+                    <li class="pl-8 -indent-8">Bodhi, B. (2012). <i>In the Buddha's Words: An Anthology of Discourses from the Pali Canon</i>. Wisdom Publications.</li>
+                    <li class="pl-8 -indent-8">Dhammananda, K. S. (2002). <i>What Buddhists Believe</i>. Buddhist Missionary Society Malaysia.</li>
+                    <li class="pl-8 -indent-8">Nyanaponika, T. (1994). <i>The Vision of Dhamma: Buddhist Writings of Nyanaponika Thera</i>. Buddhist Publication Society.</li>
+                    <li class="pl-8 -indent-8">Payre, R. (2014). <i>The Great Teacher: Educational Philosophy of the Buddha</i>. Academic Press.</li>
+                    <li class="pl-8 -indent-8">Tomlinson, C. A. (2014). <i>The Differentiated Classroom: Responding to the Needs of All Learners</i>. ASCD.</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white py-10 border-t-4 border-orange-500">
+        <div class="container mx-auto px-4 text-center">
+            <p class="khmer-muol mb-4">វិមានគរុកោសល្យពុទ្ធវិធី</p>
+            <p class="text-sm opacity-60">© ២០២៦ - រក្សាសិទ្ធិគ្រប់យ៉ាងសម្រាប់គរុអប់រំកម្ពុជា</p>
+        </div>
+    </footer>
+
+    <!-- Custom Toast Message Box -->
+    <div id="toast-box" class="fixed bottom-10 left-1/2 transform -translate-x-1/2 bg-black text-white px-6 py-3 rounded-xl shadow-2xl opacity-0 transition-all pointer-events-none z-[100]">
+        <span id="toast-message"></span>
+    </div>
+
+    <script>
+        // Navigation Logic
+        function showSection(sectionId) {
+            document.querySelectorAll('.section-content').forEach(sec => sec.classList.add('hidden'));
+            document.getElementById('sec-' + sectionId).classList.remove('hidden');
+            
+            document.querySelectorAll('nav button').forEach(btn => btn.classList.remove('active-tab'));
+            document.getElementById('tab-' + sectionId).classList.add('active-tab');
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Quiz Logic
+        const quizData = [
+            {
+                question: "តើការបង្រៀនតាមបែប 'អនុបុព្វិកថា' មានន័យដូចម្ដេច?",
+                options: ["បង្រៀនឱ្យសិស្សខ្លាច", "បង្រៀនតាមលំដាប់លំដោយពីងាយទៅពិបាក", "បង្រៀនតែអ្នកមានទ្រព្យ", "បង្រៀនដោយមិនឱ្យសិស្សសួរ"],
+                correct: 1
+            },
+            {
+                question: "រឿង 'នាងកីសាគោតមី និងគ្រាប់ស្ពៃ' ឆ្លុះបញ្ចាំងពីយុទ្ធវិធីបង្រៀនបែបណា?",
+                options: ["ការបង្រៀនឱ្យទន្ទេញមេរៀន", "ការបង្រៀនឱ្យសិស្សរត់គេចពីបញ្ហា", "ការរៀនតាមរយៈការអនុវត្ត និងដោះស្រាយបញ្ហា", "ការបង្រៀនឱ្យសិស្សសុំជំនួយពីអ្នកដទៃ"],
+                correct: 2
+            },
+            {
+                question: "គុណធម៌ណាដែលគ្រូត្រូវមាន ដើម្បីរក្សាយុត្តិធម៌ និងចិត្តកណ្តាលក្នុងថ្នាក់រៀន?",
+                options: ["មេត្តា", "ករុណា", "មុទិតា", "ឧបេក្ខា"],
+                correct: 3
+            },
+            {
+                question: "ព្រះពុទ្ធប្រៀបធៀប 'ខ្សែពិណ' ទៅនឹងអ្វី?",
+                options: ["ការរៀនដោយបង្ខំ", "ការរៀនដោយលំហែ", "ផ្លូវកណ្តាល (មជ្ឈិមាបដិបទា)", "ការរៀនឱ្យឆាប់ចប់"],
+                correct: 2
+            },
+            {
+                question: "តើ 'ឥន្ទ្រីយបរោបរិយត្តញ្ញាណ' មានន័យដូចម្ដេចក្នុងចិត្តវិទ្យាអប់រំ?",
+                options: ["ការឱ្យពិន្ទុសិស្ស", "ការស្វែងយល់ពីកម្រិតយល់ដឹង និងចរិតរបស់សិស្ស", "ការបង្រៀនសិស្សពូកែតែមួយមុខ", "ការមិនយកចិត្តទុកដាក់នឹងសិស្ស"],
+                correct: 1
+            }
+        ];
+
+        let currentQuestion = 0;
+        let score = 0;
+
+        function loadQuestion() {
+            const quizFeedback = document.getElementById('quiz-feedback');
+            quizFeedback.classList.add('hidden');
+            document.getElementById('next-btn').classList.add('hidden');
+            
+            const q = quizData[currentQuestion];
+            document.getElementById('question-text').innerText = (currentQuestion + 1) + ". " + q.question;
+            
+            const optionsContainer = document.getElementById('options-container');
+            optionsContainer.innerHTML = '';
+            
+            q.options.forEach((opt, index) => {
+                const btn = document.createElement('button');
+                btn.className = "w-full text-left p-4 rounded-xl border-2 hover:border-orange-500 hover:bg-orange-50 transition-all";
+                btn.innerText = opt;
+                btn.onclick = () => checkAnswer(index);
+                optionsContainer.appendChild(btn);
+            });
+        }
+
+        function checkAnswer(index) {
+            const q = quizData[currentQuestion];
+            const feedback = document.getElementById('quiz-feedback');
+            const btns = document.querySelectorAll('#options-container button');
+            
+            btns.forEach(b => b.disabled = true);
+            
+            feedback.classList.remove('hidden');
+            if(index === q.correct) {
+                score++;
+                feedback.innerText = "ត្រឹមត្រូវ! អស្ចារ្យណាស់។";
+                feedback.className = "p-4 rounded-lg mb-4 bg-green-100 text-green-800 font-bold border-l-4 border-green-500";
+                btns[index].classList.add('bg-green-100', 'border-green-500');
+            } else {
+                feedback.innerText = "មិនត្រឹមត្រូវទេ! ចម្លើយដែលត្រូវគឺ៖ " + q.options[q.correct];
+                feedback.className = "p-4 rounded-lg mb-4 bg-red-100 text-red-800 font-bold border-l-4 border-red-500";
+                btns[index].classList.add('bg-red-100', 'border-red-500');
+            }
+            
+            document.getElementById('next-btn').classList.remove('hidden');
+        }
+
+        function nextQuestion() {
+            currentQuestion++;
+            if(currentQuestion < quizData.length) {
+                loadQuestion();
+            } else {
+                showResult();
+            }
+        }
+
+        function showResult() {
+            document.getElementById('question-box').classList.add('hidden');
+            document.getElementById('quiz-feedback').classList.add('hidden');
+            document.getElementById('next-btn').classList.add('hidden');
+            
+            const resultBox = document.getElementById('result-box');
+            resultBox.classList.remove('hidden');
+            document.getElementById('score-text').innerText = score + " / " + quizData.length;
+            
+            showToast("អ្នកបានបញ្ចប់ការធ្វើតេស្ត!");
+        }
+
+        function restartQuiz() {
+            currentQuestion = 0;
+            score = 0;
+            document.getElementById('question-box').classList.remove('hidden');
+            document.getElementById('result-box').classList.add('hidden');
+            loadQuestion();
+        }
+
+        function showToast(msg) {
+            const box = document.getElementById('toast-box');
+            document.getElementById('toast-message').innerText = msg;
+            box.classList.remove('opacity-0');
+            box.classList.add('opacity-100');
+            setTimeout(() => {
+                box.classList.remove('opacity-100');
+                box.classList.add('opacity-0');
+            }, 3000);
+        }
+
+        // Initialize
+        window.onload = () => {
+            loadQuestion();
+            showToast("សូមស្វាគមន៍មកកាន់វិមានគរុកោសល្យ!");
+        };
+    </script>
+</body>
+</html>
